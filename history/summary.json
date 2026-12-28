@@ -4,16 +4,16 @@
     "url": "https://adelpozoman.es",
     "icon": "https://icons.duckduckgo.com/ip3/adelpozoman.es.ico",
     "slug": "adelpozoman",
-    "status": "down",
-    "uptime": "98.55%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.32%",
-    "uptimeYear": "99.34%",
+    "status": "up",
+    "uptime": "98.54%",
+    "uptimeDay": "87.67%",
+    "uptimeWeek": "98.24%",
+    "uptimeMonth": "98.91%",
+    "uptimeYear": "99.30%",
     "time": 778,
-    "timeDay": 524,
-    "timeWeek": 827,
-    "timeMonth": 754,
+    "timeDay": 623,
+    "timeWeek": 814,
+    "timeMonth": 753,
     "timeYear": 720,
     "dailyMinutesDown": {
       "2026-01-13": 36,
@@ -27,7 +27,7 @@
       "2026-11-18": 233,
       "2026-12-19": 219,
       "2026-12-18": 80,
-      "2026-12-28": 0
+      "2026-12-28": 178
     }
   },
   {
